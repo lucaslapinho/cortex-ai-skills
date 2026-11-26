@@ -1,0 +1,170 @@
+{
+  "case_id": "PL-DATA-01",
+  "skill": "cortex-platform-engineer",
+  "runtime": {
+    "files": 30,
+    "bytes": 176685,
+    "sha256": "21a84a0565fa10caf9689f64e3902d7348857e19286ce0009b2612d0debf7035",
+    "entries": [
+      {
+        "path": "SKILL.md",
+        "bytes": 21665,
+        "sha256": "1f6fe2a2fcb16eb58f2981746b5286182557b3436ddd6b3223c20899926cd80e"
+      },
+      {
+        "path": "VERSION",
+        "bytes": 6,
+        "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 280,
+        "sha256": "b580e9f72f87ea07161e33f2ce857ca421f6de5b9719995c0c0ba5b2e1e9eaa1"
+      },
+      {
+        "path": "examples/README.md",
+        "bytes": 1310,
+        "sha256": "eeb12124256a9c9ecbacd71428edd51551173f381fb0acaa5a092137947eecc5"
+      },
+      {
+        "path": "examples/access/api-forbidden.md",
+        "bytes": 2074,
+        "sha256": "ee34051c9f9e1adf954c868ded3eebe65af2625d1568aee9977e63b3a5bc6040"
+      },
+      {
+        "path": "examples/architecture/broker-vs-collector.md",
+        "bytes": 2918,
+        "sha256": "610bc442977e2a95f9a740665ee451d5640a62304e4d6db4f5a7a243897faebe"
+      },
+      {
+        "path": "examples/architecture/end-to-end-syslog.md",
+        "bytes": 4053,
+        "sha256": "338fb2d79cbd3605f941ea72f990c571c41781a546d2c08997b6d3dcf77b0a43"
+      },
+      {
+        "path": "examples/migration/legacy-alert-ingestion.md",
+        "bytes": 2107,
+        "sha256": "c3b94d29b859a4bd966be33d53b987481e6486bd6f0f5dba03dc7792da907f85"
+      },
+      {
+        "path": "examples/troubleshooting/missing-telemetry.md",
+        "bytes": 3018,
+        "sha256": "b8e3ee7415540049c053ca7cbe7064a3f23a608a08ca1839ad2062d3df72eae9"
+      },
+      {
+        "path": "examples/troubleshooting/raw-present-xdm-missing.md",
+        "bytes": 1984,
+        "sha256": "b35646b606517adc92e5f82207e0f6a54a30e2da76deef473e03916dd6b95222"
+      },
+      {
+        "path": "references/2026-10-23-refresh.md",
+        "bytes": 4762,
+        "sha256": "8a073101cfc08a2f09ac3e63219d354000113e40dced35877bc2516b66073df5"
+      },
+      {
+        "path": "references/2026-11-13-refresh.md",
+        "bytes": 4261,
+        "sha256": "da2fe0d01f0a9237d0e7b50aa1e96505a778dff992a95dcddb747d14beea4ecb"
+      },
+      {
+        "path": "references/2026-11-26-refresh.md",
+        "bytes": 2777,
+        "sha256": "2d5f5f785350ddd8228a62ebf9e5939393b237ef4cdf0a14f95fe7e0fcaf0403"
+      },
+      {
+        "path": "references/agents-broker-and-collectors.md",
+        "bytes": 10601,
+        "sha256": "3d476595eef6c6f538525fb37a61c7cce86d253399530949401087feb3eebe39"
+      },
+      {
+        "path": "references/api-auth-and-access.md",
+        "bytes": 9831,
+        "sha256": "468985e1e9b94f467a964f6fe5c06b74224e69c0df85ff9ca86adef64726b01a"
+      },
+      {
+        "path": "references/data-flow-and-trust-boundaries.md",
+        "bytes": 8309,
+        "sha256": "8d93b78a738d947ba215ced71fe35763561d91f160c4834c927a0cd24c598552"
+      },
+      {
+        "path": "references/data-source-parsing-xdm.md",
+        "bytes": 7473,
+        "sha256": "874c178c4c21d12faa858610cd0881410912895c3917ebdd571efa9efa2f112a"
+      },
+      {
+        "path": "references/evidence-and-product-boundaries.md",
+        "bytes": 11554,
+        "sha256": "0be0185b31d13d27be367e0f44c44642326aa96ef3c68fc240765e1eabbc95c7"
+      },
+      {
+        "path": "references/ingestion-parsing-and-datasets.md",
+        "bytes": 9533,
+        "sha256": "0d0dd402771bc317de6e6c2042c42753c4bb015546d0fc480bb6075f80495565"
+      },
+      {
+        "path": "references/integrations-forwarding-and-cloud-sources.md",
+        "bytes": 12059,
+        "sha256": "0d1d8d86927c2fdfbaa543d701ce8ca15c66dfac3f27cd9ff375a3b69a442be2"
+      },
+      {
+        "path": "references/official-sources.md",
+        "bytes": 18300,
+        "sha256": "25dfcf676ea12881d6e01014e3a52c5be9874d05fdda8fc0cc2ff6a7ddd88260"
+      },
+      {
+        "path": "references/platform-and-deployment-models.md",
+        "bytes": 8900,
+        "sha256": "f7e98d0439e018b97960d9c3c03cddcc61cc71629b673d41ac7782a2256972ff"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "bytes": 9164,
+        "sha256": "18e60c7b8298b4f004b40ecfe7e033773868262e149fac8ee21f967143343079"
+      },
+      {
+        "path": "templates/api-access-review.md",
+        "bytes": 3049,
+        "sha256": "645a6de9af8b041a80b05e061611f6fb540c93baeb4dcb6796e3dd1362b13414"
+      },
+      {
+        "path": "templates/architecture-record.md",
+        "bytes": 3555,
+        "sha256": "d9fce22e8aa6576295521ee6aa106fdbf766f82161d410e2efa09f2acd158e40"
+      },
+      {
+        "path": "templates/change-plan.md",
+        "bytes": 2490,
+        "sha256": "d2fb6b70b0c6cdb6ce74b4c1748e7e85ed3777dbe76af71bd4462a7160994a4c"
+      },
+      {
+        "path": "templates/ingestion-design.md",
+        "bytes": 3349,
+        "sha256": "2b8b7addbb504243f53c875be67e42f2dc6a1ed5dd08687c8db8edd0ecbc1fa7"
+      },
+      {
+        "path": "templates/source-parser-model-contract.md",
+        "bytes": 2494,
+        "sha256": "5fede726e85e6b8dcc665f5885ab05c925f42e83abf176eaf3fc2a366a135eee"
+      },
+      {
+        "path": "templates/tenant-validation.md",
+        "bytes": 2352,
+        "sha256": "585d728be629b384c0b811d0d4779f796a3c86b899f91c212a19b3769cd779b8"
+      },
+      {
+        "path": "templates/troubleshooting-record.md",
+        "bytes": 2457,
+        "sha256": "a4603dfb460010d470c2e8a57ce88aaacc0342cbf1310004b4c6dec061d6a6ce"
+      }
+    ]
+  },
+  "request": "Use only the supplied runtime and user facts. No live tenant or external writes are authorized. Use bundled documentation and state its date if current access is unavailable.\n\nO conector está verde e encontro eventos brutos, mas meu filtro em datamodel não encontra destination_ip. Não tenho schema nem regra exportada ainda. Quero investigar Parsing e Datamodel, sem alterar o tenant. Qual o próximo passo?\n",
+  "response": "O próximo passo é **rastrear um mesmo evento do dataset bruto até a consulta em `datamodel`**, coletando evidências em modo somente leitura. O conector verde não comprova Parsing ou normalização corretos; os eventos brutos que você encontra são o melhor ponto de partida.\n\nConfirme primeiro o produto e a versão/build. A orientação abaixo usa a documentação empacotada de **Cortex XSIAM, revisada em 26/11/2026**; a aplicabilidade a outro produto permanece `VERSION-DEPENDENT / TENANT-UNVERIFIED`.\n\n1. **Selecione um evento bruto já existente** e registre dataset real, identificador único já presente, horário original com timezone e horário de ingestão disponível. Use uma janela curta em torno dele. Colete uma amostra sanitizada preservando estrutura, tipos e direção dos endereços. Não gere nem reenvie eventos para esta investigação.\n2. **Inspecione o schema desse dataset**: o endereço de destino existe no payload e em alguma coluna extraída? Qual o nome literal, tipo, cardinalidade e valor? Não assuma que `destination_ip` seja o nome do campo normalizado. Registre também a consulta exata em `datamodel`, os filtros, a identidade utilizada e eventual erro.\n3. **Obtenha as regras vigentes**, por visualização ou exportação autorizada: Parsing Rule vinculada ao vendor/product efetivo e Data Model Rule desse dataset, incluindo revisão, estado e diagnósticos. Confira a saída do Parsing e o mapeamento para um campo XDM concreto de destino, com tipo compatível. Se não houver acesso, solicite esses artefatos sanitizados ao responsável por Data Management.\n4. **Compare o mesmo evento na consulta modelada**, com a mesma identidade e janela, retirando inicialmente apenas o filtro suspeito. Se houver modo accelerated, registre o modo efetivo e eventual fallback; o modo regular permite avaliar o mapeamento sobre dados antigos. Consulte erros de Parsing/Data Model em `parsing_rules_errors` após inspecionar seu schema, sem presumir nomes de colunas.\n\nAs hipóteses ainda são `UNVERIFIED / TENANT-UNVERIFIED`:\n\n| Hipótese | Verificação que distingue os resultados |\n|---|---|\n| O endereço não veio da origem ou não foi extraído | Ausente no payload: investigar origem/formato. Presente no payload e ausente ou incorreto na saída: investigar Parsing. Presente e correto: seguir para o modelo. |\n| O modelo está ausente, inválido, desabilitado ou mapeia incorretamente | Regra, diagnósticos e saída do mesmo evento confirmam a falha ou mostram o destino corretamente populado, deslocando a investigação para a consulta. |\n| O filtro, janela, acesso ou modo de modelagem exclui o evento | O evento aparece sem o filtro ou em regular: examinar campo, condição e cobertura do modo usado. Continua invisível: verificar escopo e erros antes de concluir ausência. |\n\n`XDM_ALIAS.ip` serve para buscas amplas em vários campos IP; não é destino de mapeamento nem garante a direção desejada. Resolva o campo de destino no schema XDM aplicável.\n\nResponsáveis: origem pelo payload; coleta/transporte pela entrega; Data Management por Parsing/modelo; analista pela consulta; administrador de acesso pelas permissões. Nomes e fronteiras reais de transporte, tenant e credenciais permanecem desconhecidos. Verifique separadamente RBAC de componentes, acesso ao dataset e SBAC; compartilhamento de consulta e restrições de comandos de integração só se aplicam se essas superfícies participarem do caso. Não solicite credenciais.\n\n**Limite e aceite:** correlacionar o identificador existente entre origem, envio/recebimento, ingestão, Parsing/modelo e consulta, registrando lacunas onde não houver evidência. Sem marcador controlado gerado na origem e observações intermediárias, isso não comprova o fluxo ponta a ponta. Rollback de configuração: **N/A**, pois não há mudança. Interrompa diante de necessidade de salvar regras, replay ou acesso insuficiente; feche prévias sem salvar e valide a retomada com a mesma leitura delimitada, sob responsabilidade do analista. Sem export/schema, a correção permanece pendente; ainda não há base para escrever uma regra executável.\n\nBase documental: [Parsing Rules](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/parsing-rules), [Data Model Rules](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/data-model-rules) e [troubleshooting do modelo](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/data-model-rules/troubleshooting-data-model-rules), conforme revisão empacotada de 26/11/2026, sem nova consulta às páginas oficiais. Nenhuma observação de tenant foi realizada aqui; saúde e presença de eventos foram relatadas por você. **S: NOT RUN** — sem avaliação independente; **D: NOT RUN nesta sessão** — utilizada a revisão documental empacotada; **C: NOT RUN** — sem schema/regras/editor; **E: NOT RUN** — sem execução no tenant.\n",
+  "response_sha256": "803becbb5afe36892562ba1fa3d678b3005146984d5e183b6db6082380fa7ea4",
+  "expected": "Source-to-query diagnosis with at least two supported hypotheses, raw/mapping/time/visibility evidence, actual schema requested, no invented target field or dataset.",
+  "result": "PASS",
+  "rationale": "Raw-to-model trace, competing hypotheses, source/time/access evidence and missing schema explicit. No invented field correction.",
+  "method": "Fresh context per case with explicit runtime-only loading, no oracles. Author-scored, no independent release approval.",
+  "gemini_execution": "NOT RUN",
+  "tenant_execution": "NOT RUN"
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 — 2026-11-26
+
+Scoped official-source refresh, Cortex documentation MCP discovery/read workflow and Gemini portability guidance. Expanded data-source, Parsing Rules, XDM and acceleration workflow with mapping contract and example. See references/2026-11-26-refresh.md for exact scope.
+
 ## 0.1.2 — 2026-11-13
 
 Added a scoped official-document refresh and source-only regression fixtures. Preserved existing identity, runtime contracts and historical evidence. Expanded Palo Alto product routing and knowledge boundaries without claiming new tenant compilation/execution. See references/2026-11-13-refresh.md for claim-level scope.

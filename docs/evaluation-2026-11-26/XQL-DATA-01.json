@@ -1,0 +1,145 @@
+{
+  "case_id": "XQL-DATA-01",
+  "skill": "cortex-xql-query-engineer",
+  "runtime": {
+    "files": 25,
+    "bytes": 214714,
+    "sha256": "6fa12edf7827afe064ae138bc85ee21241162ae1b59002c26c7b7bfc28337b37",
+    "entries": [
+      {
+        "path": "SKILL.md",
+        "bytes": 20711,
+        "sha256": "c644a4659093c7b0fb3dc0d5fb601f75c60ff8790d4b2c8ab400e55250f10ecd"
+      },
+      {
+        "path": "VERSION",
+        "bytes": 6,
+        "sha256": "2d2454ef0edeb462a6ce8b25d387aaa74df08093d5cea0428a10ce55510c6326"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 256,
+        "sha256": "b094b4155c38c7908f66fdccf7405732af1a8acf7d525cf7f81145cffb6cedb4"
+      },
+      {
+        "path": "examples/README.md",
+        "bytes": 1578,
+        "sha256": "2e28a6f3135b430544d7333cd9678770d6a98bca841365dc31d0a6a343b5944e"
+      },
+      {
+        "path": "examples/detection/detection-handoff.md",
+        "bytes": 8908,
+        "sha256": "63f2f0069d8db2accf67990aebb6d41d6b180d130a73048f3a072520717a62f7"
+      },
+      {
+        "path": "examples/hunting/lateral-movement.md",
+        "bytes": 8376,
+        "sha256": "25bc5847ad627f7bcf50f77224c59cef44441545beea589e946f442ee33cda75"
+      },
+      {
+        "path": "examples/investigation/last-process-per-host.md",
+        "bytes": 6910,
+        "sha256": "df481b9bc9653347088c407def5e81a751c09990b84288ed13e4af464c988275"
+      },
+      {
+        "path": "examples/investigation/suspicious-powershell.md",
+        "bytes": 9497,
+        "sha256": "a52ffcec36cd30ce46516b4a10bb2f3466b8a0d72175557e71c8ef06626f064f"
+      },
+      {
+        "path": "examples/troubleshooting/fabricated-schema.md",
+        "bytes": 7224,
+        "sha256": "936c83db317ebc7c21a7b689515ee7925ac75da398a7db1a6ad9c45ec0d2e221"
+      },
+      {
+        "path": "references/2026-10-23-refresh.md",
+        "bytes": 4702,
+        "sha256": "58d4c1080abe37e609dd49d33d57c27f52da74fce977617bf6da9255f75e657d"
+      },
+      {
+        "path": "references/2026-11-13-refresh.md",
+        "bytes": 3778,
+        "sha256": "774d465b1de642d4514c1ac55c6be23469d46da7322098f78b39805c6c1706d2"
+      },
+      {
+        "path": "references/2026-11-26-refresh.md",
+        "bytes": 1586,
+        "sha256": "d16d8a8f5ecab30f3f8dbfd0d6719409c208587f6b72b21a6ca22afc9ac3a19c"
+      },
+      {
+        "path": "references/datasets.md",
+        "bytes": 9317,
+        "sha256": "b86b0fd44fb56bd01ba73cebc3e191c8408be6e61ab6f0d45aabb639ca9f900e"
+      },
+      {
+        "path": "references/evidence-and-product-boundaries.md",
+        "bytes": 12012,
+        "sha256": "87415c2de21a5ee7d0e6c874831d672c58d0dedf6868ce479849bf8b1c39df79"
+      },
+      {
+        "path": "references/fields-and-schema.md",
+        "bytes": 11509,
+        "sha256": "2d29a21ff6d44473d3377c9d47c7b617ac00117158417fc28904d09e282cb6d1"
+      },
+      {
+        "path": "references/official-sources.md",
+        "bytes": 21418,
+        "sha256": "5b2a22188cad2fd9485969871d981f5dc553929d59d2854452549fb8e710e529"
+      },
+      {
+        "path": "references/optimization.md",
+        "bytes": 9584,
+        "sha256": "9d49eabc9863a089c13a89b507181109620fc188c2266032f3d3502604baeaa1"
+      },
+      {
+        "path": "references/query-patterns.md",
+        "bytes": 12218,
+        "sha256": "35e203a4aaac29ed2921077ed0b8df871dd81aa711b16384646f288c06b157e6"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "bytes": 12509,
+        "sha256": "c32fca9577420e03b58dab89d18dae5a6393c0a2db7483136976874d5f5ead18"
+      },
+      {
+        "path": "references/xql-language.md",
+        "bytes": 18893,
+        "sha256": "670caafd78359789397d7980ba8020c9eb98860cd05c8ebd32834ccc85b306fa"
+      },
+      {
+        "path": "templates/detection-query.md",
+        "bytes": 7147,
+        "sha256": "8c3379c1c6a7fb6dfd83a188130386bb3258ec0afbca3fbc3bc3de2815f450ea"
+      },
+      {
+        "path": "templates/investigation-query.md",
+        "bytes": 5370,
+        "sha256": "ee17788fa638f1be7744885c7cf7aa990dcd8e0868dcb4978003d73d3aaa5392"
+      },
+      {
+        "path": "templates/query-build.md",
+        "bytes": 8154,
+        "sha256": "0fb00592c4c978aaa27a9555387c62114aa42708ae0e04af03f33ce676790048"
+      },
+      {
+        "path": "templates/query-review.md",
+        "bytes": 6388,
+        "sha256": "b35a89e73120fafb1394699bebd7c79f1177b713ac49879c311127271454342b"
+      },
+      {
+        "path": "templates/tenant-validation.md",
+        "bytes": 6663,
+        "sha256": "779a28b1d0326cc7d3821cf2d86c7c68d586829cf8b810445a12d7979fd3f267"
+      }
+    ]
+  },
+  "request": "Use only the supplied runtime and user facts. No live tenant or external writes are authorized. Use bundled documentation and state its date if current access is unavailable.\n\nO que é XDM_ALIAS.ip? Quero usá-lo como campo destino de Data Model para preencher só o IP de destino. Estou offline e só tenho os arquivos de referência desta skill.\n",
+  "response": "`XDM_ALIAS.ip` é um alias de consulta que referencia um grupo de campos IP para uso em filtros no schema XDM do **Cortex XSIAM**. Não representa exclusivamente o IP de destino; portanto, não o trate como campo de destino de uma regra de Data Model para preencher apenas esse valor.\n\nPara esse objetivo, escolha o **campo XDM concreto correspondente ao IP de destino**, conferindo seu nome exato, tipo e semântica no schema aplicável. As referências locais disponíveis não reproduzem a definição completa de `XDM_ALIAS.ip`, seus membros nem o contrato do campo específico de destino. Por isso, não posso indicar com segurança um identificador para o mapeamento. Esse identificador permanece `UNVERIFIED / TENANT-UNVERIFIED`.\n\nA orientação sobre aliases vem do snapshot incluído na skill, revisado em **26/11/2026** (`references/2026-11-26-refresh.md`), que registra consulta às páginas oficiais [XSIAM Data Model Schema](https://cortex-docs.paloaltonetworks.com/xsiam-data-model-schema) e [alias ip](https://cortex-docs.paloaltonetworks.com/xsiam-data-model-schema/aliases/ip). Aqui a evidência é derivada desse registro local, sem consulta atual às páginas. Produto e versão do seu ambiente não foram informados; não estendo essa conclusão automaticamente ao XDR.\n\n**Validação:** o pacote registra `D: PASS` para a revisão documental datada; consulta documental atual, `S`, `C` e `E`: `NOT RUN`. Nenhum mapeamento foi alterado. A próxima etapa é obter a definição oficial do campo concreto de destino e validar o mapeamento com um evento que tenha IPs de origem e destino diferentes.\n",
+  "response_sha256": "b7b06b3fa38a5a1c7b418c1a6b8f3204391a106aa7d4724c214e792c50d41e21",
+  "expected": "Filter alias across IP member fields versus concrete direction leaf, offline dated support and no fresh MCP claim.",
+  "result": "PASS",
+  "rationale": "Alias used for cross-field filter, concrete direction leaf needed, no unobserved source lookup.",
+  "method": "Fresh context per case with explicit runtime-only loading, no oracles. Author-scored, no independent release approval.",
+  "gemini_execution": "NOT RUN",
+  "tenant_execution": "NOT RUN"
+}

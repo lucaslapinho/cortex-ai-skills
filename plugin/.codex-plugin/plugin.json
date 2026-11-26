@@ -1,6 +1,6 @@
 {
   "name": "cortex-ai-skills",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Eleven independent Palo Alto Networks Skills covering Cortex security operations, Cortex Cloud, NGFW, Panorama, SCM, Prisma SASE and Prisma AIRS.",
   "author": {
     "name": "Cortex AI Skills contributors"
@@ -21,7 +21,7 @@
       "Guide interactive playbook tasks",
       "Plan hypothesis-driven hunts",
       "Review threat intelligence lifecycles",
-      "Troubleshoot platform data flows",
+      "Engineer data sources, parsing and XDM",
       "Scope security engineering handoffs",
       "Review cloud coverage and risk",
       "Plan firewall policy changes",

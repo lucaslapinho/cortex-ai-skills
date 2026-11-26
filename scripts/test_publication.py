@@ -76,6 +76,12 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "canonical source"):
             validation.validate_plugin_release(root / "packages/0.1.1", plugin, canonical={})
 
+    def test_021_historical_release_validates_own_snapshot(self):
+        root = Path(__file__).resolve().parents[1]
+        self.assertEqual(validation.validate_plugin_release(
+            root / "packages/0.2.1", plugin,
+            pinned_manifest=validation.PLUGIN_021_MANIFEST_SHA256), 12)
+
     def test_historical_pin_rejects_mutation(self):
         root = Path(__file__).resolve().parents[1]
         with tempfile.TemporaryDirectory() as temporary:

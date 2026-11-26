@@ -1,3 +1,4 @@
+<!-- Current content 0.1.1; release review 2026-11-26. -->
 # Cortex Cloud Engineer
 
 Version 0.1.0. Canonical source: this directory. Begin with [SKILL.md](SKILL.md); read the domain references only when the task calls for them. The agent adapter is host-specific metadata, not a separate executing agent.

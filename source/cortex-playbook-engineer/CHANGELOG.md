@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-11-26
+
+Scoped official-source refresh, Cortex documentation MCP discovery/read workflow and Gemini portability guidance. Preserved public identity and existing task contracts. See references/2026-11-26-refresh.md for exact scope.
+
 ## 0.2.0 — 2026-11-14
 
 - Added guided task cards, local interactive checklists with a complete text fallback, and focused error correction. Explicit requests for complete multi-task output remain supported.

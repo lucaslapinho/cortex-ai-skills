@@ -1,6 +1,7 @@
+<!-- Current content 0.2.1; release review 2026-11-26. -->
 # Cortex Security Engineer
 
-Current content version 0.2.0: read the [2026-11-13 refresh](references/2026-11-13-refresh.md) and current [validation ledger](VALIDATION.md). Earlier review and installation results retain their historical scope.
+Current content version 0.2.1: read the [2026-11-13 refresh](references/2026-11-13-refresh.md) and current [validation ledger](VALIDATION.md). Earlier review and installation results retain their historical scope.
 
 `cortex-security-engineer` is the cross-domain intake and orchestration Skill for Cortex security engineering. It converts an ambiguous or multi-domain request into an evidence-bounded decision record, routes specialist mechanics, sequences dependencies, and preserves ownership, approval, validation, and operations gates.
 

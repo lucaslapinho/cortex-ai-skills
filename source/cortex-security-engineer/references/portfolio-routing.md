@@ -9,7 +9,7 @@ The coordinator owns cross-domain scope, evidence and dependencies. Specialist n
 | SOAR/AI tasks and notifications | cortex-playbook-engineer | Native task/context/command contract |
 | Hypothesis and evidence-led hunt | cortex-threat-hunter | Coverage versus negative conclusion |
 | Intelligence and indicator lifecycle | cortex-tim-engineer | Verdict/export versus enforcement |
-| XSIAM/XDR/XSOAR platform | cortex-platform-engineer | Agent, Broker, Collector, Engine and integration roles |
+| Data sources, Parsing Rules/XQLp, Data Model Rules/XDM and XSIAM/XDR/XSOAR platform | cortex-platform-engineer | Source receipt, parsing, mapping, dataset visibility and component roles |
 | Cortex Cloud posture, runtime and AppSec workflows | cortex-cloud-engineer | CSPM/CIEM/DSPM/AI-SPM, scanning, code-to-runtime and tenant entitlements |
 | PA/VM/CN-Series, PAN-OS, Cloud NGFW, Panorama/SCM | palo-alto-firewall-engineer | Effective dataplane and manager/provider-specific changes |
 | Prisma Access, SD-WAN, Browser and workforce AI access | prisma-sase-engineer | User/site/app path and management model |

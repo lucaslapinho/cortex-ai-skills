@@ -1,6 +1,7 @@
+<!-- Current content 0.1.3; release review 2026-11-26. -->
 # Cortex Threat Hunter
 
-Current content version 0.1.2: read the [2026-11-13 refresh](references/2026-11-13-refresh.md) and current [validation ledger](VALIDATION.md). Earlier review and installation results retain their historical scope.
+Current content version 0.1.3: read the [2026-11-13 refresh](references/2026-11-13-refresh.md) and current [validation ledger](VALIDATION.md). Earlier review and installation results retain their historical scope.
 
 Version 0.1.2
 

@@ -20,6 +20,7 @@ ROOT_DIRS = {"source", "packages", "docs", "scripts", ".github", "plugin"}
 BASELINE_MANIFEST_SHA256 = "66d7a34594fac43d2291ecccfef93c6b8d52296f9d7709041b355ed299f07742"
 PLUGIN_011_MANIFEST_SHA256 = "f6e3c3fb306f40b34c2fcc972dbd86a67dbb9c977795ebcc589e36d06dea1208"
 PLUGIN_020_MANIFEST_SHA256 = "afcab35d5b72da8d23afb0184dd60979675d447baa6b655a074d59b600bbf48e"
+PLUGIN_021_MANIFEST_SHA256 = "7e5b65f4b960eb23833b979cdb91e5e7500fbe70a8f4af186ee90acf48df630d"
 SKIP = {".git", "__pycache__", ".pytest_cache"}
 TEXT_EXTENSIONS = {".md", ".py", ".yaml", ".yml", ".json"}
 PATTERNS = (
@@ -249,14 +250,29 @@ def validate(root: Path = ROOT) -> dict:
                                              pinned_manifest=PLUGIN_011_MANIFEST_SHA256)
     plugin_archives += validate_plugin_release(root / "packages/0.2.0", plugin,
                                              pinned_manifest=PLUGIN_020_MANIFEST_SHA256)
+    plugin_archives += validate_plugin_release(root / "packages/0.2.1", plugin,
+                                             pinned_manifest=PLUGIN_021_MANIFEST_SHA256)
     current_packages = root / "packages" / current_report["plugin_version"]
-    if current_packages.name not in {"0.1.1", "0.2.0"}:
+    if current_packages.name not in {"0.1.1", "0.2.0", "0.2.1"}:
         plugin_archives += validate_plugin_release(current_packages, plugin, canonical=current_payload)
+    export_spec = importlib.util.spec_from_file_location("current_gemini_export", root / "scripts/build_gemini.py")
+    exporter = importlib.util.module_from_spec(export_spec)
+    export_spec.loader.exec_module(exporter)
+    version = current_report["plugin_version"]
+    export_path = root / "packages/downloads" / f"cortex-ai-skills-{version}-gemini-export.zip"
+    if plugin.read_zip(export_path) != exporter.export_payload(root):
+        raise ValueError("Gemini export differs from canonical source")
+    collection = root / "packages/downloads" / f"cortex-ai-skills-{version}-extract-first.zip"
+    expected_collection = {p.name: p.read_bytes() for p in current_packages.glob("*-runtime.zip")}
+    if plugin.read_zip(collection) != expected_collection:
+        raise ValueError("Individual Skill download collection differs from release")
     return {
         "result": "FAIL" if errors else "PASS",
         "files": len(files),
         "source_files": len(source_files),
         "archives": len(archive_records) + plugin_archives,
+        "gemini_export": "PASS",
+        "individual_skill_collection": "PASS",
         "archive_members": members,
         "local_links": local_links,
         "errors": errors,

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — 2026-11-26
+
+- Added scoped Cortex Documentation MCP refreshes to all eleven Skills and official vendor review for Firewall, SASE and AIRS.
+- Expanded cortex-platform-engineer to 0.2.0 with data sources, Parsing Rules/XQLp and Data Model/XDM workflow, mapping contract, timestamp and acceleration checks.
+- Added deterministic Gemini Apps individual Skill exports, Gems knowledge/instructions and a Gemini CLI layout from the same canonical runtime.
+- Preserved historical release identities and added export regression checks. Import and target execution require separate validation.
+
 ## 0.2.1 — 2026-11-14
 
 - Updated cortex-playbook-engineer to 0.2.0 with guided task cards, optional local interactive controls, compact error fixes and complete batch delivery when requested.

@@ -1,5 +1,19 @@
 # Validation ledger
 
+## Revision 0.1.1 — 2026-11-26
+
+Runtime identity `6a53e4b17640a79d6b5c4e3d9c578bf38f465141c61630509f47c16b76d02e9b` (9 files). This revision adds a scoped official-source/MCP workflow update. Platform adds source, Parsing Rules and XDM implementation guidance. Current authoring-session source review uses Cortex Documentation MCP for the portal and official vendor pages for other product families.
+
+| Level | Result | Scope |
+|---|---|---|
+| S | NOT RUN | Selected scenario grading is recorded separately in the dated release report. Earlier runtime evaluations retain their original identity. |
+| D | PASS | Only claims in references/2026-11-26-refresh.md. |
+| C | NOT RUN | No Gemini/ChatGPT import or target editor/schema acceptance. |
+| E | NOT RUN | No tenant execution or deployed data-path observation. |
+
+Static build and export checks are author-side checks. The [release validation report](https://github.com/lucaslapinho/cortex-ai-skills/blob/main/docs/validacao.md) records completed checks and the evaluation sample.
+
+
 ## Version 0.1.0 — 2026-11-13
 
 Runtime identity: `86ac68ed8e142c6e3be927b1e547e4207b7e3df2cf32dfe3cc26bd6635f7c83e` (8 files). Historical records below apply to their own bytes, not this revision.

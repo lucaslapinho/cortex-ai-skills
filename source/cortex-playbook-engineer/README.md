@@ -1,6 +1,7 @@
+<!-- Current content 0.2.1; release review 2026-11-26. -->
 # Cortex Playbook Engineer
 
-Current content version 0.2.0: read the [2026-11-13 refresh](references/2026-11-13-refresh.md) and current [validation ledger](VALIDATION.md). Earlier review and installation results retain their historical scope.
+Current content version 0.2.1: read the [2026-11-13 refresh](references/2026-11-13-refresh.md) and current [validation ledger](VALIDATION.md). Earlier review and installation results retain their historical scope.
 
 Standalone AI Skill for designing, reviewing, refactoring, and troubleshooting safe Cortex XSIAM or Cortex XSOAR automation.
 
@@ -37,7 +38,7 @@ This version contains only `CONCEPTUAL` and `CONFIGURATION GUIDANCE` examples. I
 
 ## Maturity
 
-Current version: `0.2.0`
+Current version: `0.2.1`
 
 The release remains pre-1.0 because no live Cortex tenant, installed-content inventory, command-schema export, playbook import, debugger run, response action, or production observation was available. Static and authored-test checks do not close those gaps.
 
